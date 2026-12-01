@@ -1,15 +1,15 @@
 #EXTM3U
 
 #EXTINF:-1 group-title="Atresplayer" tvg-name="Antena 3" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2023/07/03/B310C7BA-4E3C-4E6E-9D93-F433FD695D08.png",Antena 3
-https://atres-live.atresmedia.com/7bbcac21b54c9e5b30375168750bc830e39a7880_ES_1794849410_1794878150/hlsts/live/antena3_usp/antena3_usp.isml/playlist.m3u8
+https://atres-live.atresmedia.com/b0afb88644cb14235d9a475bbe912dc5b8bc8652_ES_1796147304_1796176044/hlsts/live/antena3_usp/antena3_usp.isml/playlist.m3u8
 
 #EXTINF:-1 group-title="Atresplayer" tvg-name="Aqui No Hay Quien Viva" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2023/06/23/9F9EF36E-8B6F-4817-8E0A-94B6B8DFBE54.png",Aqui No Hay Quien Viva
 https://fast-channels.atresmedia.com/5e0495d7b4180c456c641b65e97f3c7a4792dae2/648ef3951756b0e425af83cc/648ef3951756b0e425af83cc.m3u8
 
 #EXTINF:-1 group-title="Atresplayer" tvg-name="Atreseries" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2026/03/20/42BBDBB8-D3B3-4287-8B94-9F3A9A633CC1.png",Atreseries
-https://atres-live.atresmedia.com/3528a3cb1edf62b3c2c1952bdd63a9b5fb3aed24_ES_1794849412_1794878152/hlsts/live/a3series_usp/a3series_usp.isml/playlist.m3u8
+https://atres-live.atresmedia.com/656abca0e3baf3e65f375e83f55ff8940c54f2c7_ES_1796147306_1796176046/hlsts/live/a3series_usp/a3series_usp.isml/playlist.m3u8
 
-#EXTINF:-1 group-title="Atresplayer" tvg-name="Canal Flooxer" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2024/02/08/63DFC55A-B40F-4FC7-942D-DDE2645CD841.png",Canal Flooxer
+#EXTINF:-1 group-title="Atresplayer" tvg-name="Canal Flooxer" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages01/2024/09/30/9644F302-473F-4D58-9580-87AFE257B95F.png",Canal Flooxer
 https://fast-channels.atresmedia.com/1b9f24fdf7f00ec62855d044df3ecb5dc5aa230f/5c1285e47ed1a861f8125285/5c1285e47ed1a861f8125285.m3u8
 
 #EXTINF:-1 group-title="Atresplayer" tvg-name="Canal Kidz" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2023/07/04/C5C6C6E4-E7AB-481C-9D69-3EC9ABF96254.png",Canal Kidz
@@ -18,7 +18,7 @@ https://fast-channels.atresmedia.com/7dbb813cd054f3c2c0ceb064ab225e7b6f7045db/64
 #EXTINF:-1 group-title="Atresplayer" tvg-name="Clasicos" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2023/06/23/BC22C361-DC41-4A52-98AB-3897B6B07587.png",Clasicos
 https://fast-channels.atresmedia.com/8f407455c0c446ad7ca81bdd69aea41125e50d92/648ef12c2bfab0e4507e0d61/648ef12c2bfab0e4507e0d61/1.m3u8
 
-#EXTINF:-1 group-title="Atresplayer" tvg-name="Comedia" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2023/06/23/9A79D4E5-685E-42C0-B109-F695F668D74B.png",Comedia
+#EXTINF:-1 group-title="Atresplayer" tvg-name="Comedia" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2023/06/23/6EB53979-A38A-473E-AFA0-47ABBFC8CAE3.png",Comedia
 https://fast-channels.atresmedia.com/b144fb52a7d989904ef848f8b183903be9903bd3/648ef23d2bfab0e4557e0d61/648ef23d2bfab0e4557e0d61.m3u8
 
 #EXTINF:-1 group-title="Atresplayer" tvg-name="El Club De La Comedia" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2023/07/04/E3636295-CCD9-4325-8293-E9867F457A9C.png",El Club De La Comedia
@@ -34,25 +34,25 @@ https://fast-channels.atresmedia.com/b512f9b72e28929cf068f1e88498f37646b9cdda/64
 https://fast-channels.atresmedia.com/bc479bc439c4dcd32e09ecd3abce821eb8e7d284/648ef50a2bfab0e4607e0d61/648ef50a2bfab0e4607e0d61.m3u8
 
 #EXTINF:-1 group-title="Atresplayer" tvg-name="laSexta" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages01/2023/07/04/0BE4DF1B-FA09-450D-A8DD-2542C2C0F7A1.png",laSexta
-https://atres-live.atresmedia.com/ade4357cb2052fed93ba9c30db4e7c35384092ce_ES_1794849410_1794878150/hlsts/live/lasexta_usp/lasexta_usp.isml/playlist.m3u8
+https://atres-live.atresmedia.com/e902b8543b6b96047f2c8c15b7edef5ad01c2074_ES_1796147304_1796176044/hlsts/live/lasexta_usp/lasexta_usp.isml/playlist.m3u8
 
-#EXTINF:-1 group-title="Atresplayer" tvg-name="Mega" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2024/01/08/57CEBA30-D186-427F-B59A-25A1DE4420BB.png",Mega
-https://atres-live.atresmedia.com/7ad23b8bf2ef702bb223c21949502aa455d66cf5_ES_1794849411_1794878151/hlsts/live/mega_usp/mega_usp.isml/playlist.m3u8
+#EXTINF:-1 group-title="Atresplayer" tvg-name="Mega" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2026/10/01/0A6FCF40-4C29-4A1C-BB03-E268CF1136A5.png",Mega
+https://atres-live.atresmedia.com/f2acdfa9df6f2933338fc4d38a6273db856aa8c9_ES_1796147305_1796176045/hlsts/live/mega_usp/mega_usp.isml/playlist.m3u8
 
-#EXTINF:-1 group-title="Atresplayer" tvg-name="Mentes Inquietas" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2023/07/03/3A1855C7-28EA-4E7D-A9C4-4F8C1023B871.png",Mentes Inquietas
+#EXTINF:-1 group-title="Atresplayer" tvg-name="Mentes Inquietas" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2023/07/04/BF720C10-6AC7-4ABB-AB55-56AC22DD4B75.png",Mentes Inquietas
 https://fast-channels.atresmedia.com/20e30558d9257838b3606ff51b0454ac50e56550/648ef3162bfab0e4587e0d61/648ef3162bfab0e4587e0d61.m3u8
 
-#EXTINF:-1 group-title="Atresplayer" tvg-name="Multicine" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages01/2025/06/24/1A79D9A7-4E0D-4128-8BEE-402F46EA92FA.png",Multicine
+#EXTINF:-1 group-title="Atresplayer" tvg-name="Multicine",Multicine
 https://fast-channels.atresmedia.com/174ad081ccc341d4bd9f4db9c99c1d4f6797f71e/648ef18c1756b0e41daf83cc/648ef18c1756b0e41daf83cc.m3u8
 
 #EXTINF:-1 group-title="Atresplayer" tvg-name="Navidad",Navidad
 https://fast-channels.atresmedia.com/1c0917a331e9f60068c79af1ce2ed2cbee823edd/6925ce76a7fab0e490e2e7ac/6925ce76a7fab0e490e2e7ac.m3u8
 
 #EXTINF:-1 group-title="Atresplayer" tvg-name="Neox" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2023/06/23/F462CCFC-FFFC-490D-BBB2-604A94D5F099.png",Neox
-https://atres-live.atresmedia.com/09ab5f0b23190dddaf78412481e79140fd26ecc4_ES_1794849411_1794878151/hlsts/live/neox_usp/neox_usp.isml/playlist.m3u8
+https://atres-live.atresmedia.com/389b26bf3e0bb9cdd92dfc39e97dc41bbce3b2cc_ES_1796147305_1796176045/hlsts/live/neox_usp/neox_usp.isml/playlist.m3u8
 
 #EXTINF:-1 group-title="Atresplayer" tvg-name="Nostalgia" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2023/06/23/20040F96-DC7C-4281-A8B8-A8495697595C.png",Nostalgia
 https://fast-channels.atresmedia.com/e68cd5af4b474925c981b1106a9077c19422c2f1/6af598889ce11c000727d690/6af598889ce11c000727d690/1.m3u8
 
-#EXTINF:-1 group-title="Atresplayer" tvg-name="Nova" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages01/2026/06/16/82C73237-4EBC-4CA9-A2FA-E16579002987.png",Nova
-https://atres-live.atresmedia.com/c3a2d268b89ad24abcff64986d88121095a22b1d_ES_1794849411_1794878151/hlsts/live/nova_usp/nova_usp.isml/playlist.m3u8
+#EXTINF:-1 group-title="Atresplayer" tvg-name="Nova" tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages01/2026/07/23/161069C7-CC22-4C7D-ACE6-E7B8CAEE8C05.png",Nova
+https://atres-live.atresmedia.com/98fe7c015daa5aecd03d30a19461d34a9469a1ea_ES_1796147305_1796176045/hlsts/live/nova_usp/nova_usp.isml/playlist.m3u8

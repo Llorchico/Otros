@@ -38,3 +38,6 @@ https://fast-tailor.3catdirectes.cat/v1/channel/vinagreta/hls.m3u8
 
 #EXTINF:-1 tvg-id="cameresdeltemps.es" group-title="3Cat | Temàtics",Càmeres del temps
 https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8
+
+#EXTINF:-1 tvg-id="oca1.es" group-title="3Cat | Temàtics",Oca1
+https://directes-tv-cat.3catdirectes.cat/live-content/oca1-hls/master.m3u8

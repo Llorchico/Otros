@@ -27,8 +27,6 @@ https://linear-10.frequency.stream/dist/rad/10/hls/master/playlist.m3u8
 https://d3d85c7qkywguj.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/FiteTV-RAD/263.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://static.12core.net/media/content/stream/8359fc05-afb8-43a1-8cf5-a321cd5b66df/0288e6a8cc7892af4efe7fd9f0c32eb7" group-title="Health & Fitness", OmStars TV
 https://ddjtw8864o7z6.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/RAD-Dooya-OMSTARS/281.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://static.12core.net/media/content/stream/9da0c06d-5097-45af-b05f-ff9874a97316/5a7d281f90f3e1814e14ea48df7b43e0" group-title="TV", GTV
-https://vodcdn.bamboo-cloud.com/livehls/68c525e1063044539b09c253/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://static.12core.net/media/content/stream/8fd0f748-c785-4b6b-9b4b-07826a714fb0/d92d7583d596c0bc08d90b8953e7e2e9" group-title="Sports", Frogs Today TV
 https://e7f54eadbe28b6cdbe6018ea043f2209.s7c03u.channel-assembly.mediatailor.us-east-2.amazonaws.com/v1/channel/RadTCUStream/output.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://static.12core.net/media/content/stream/58a4c506-fe3c-47bc-9004-2d931eb89b3f/c8d1c08bf3483f336abff93c714b7a71" group-title="Entertainment", Hi Drama
@@ -41,11 +39,13 @@ https://global2.cgtn.cicc.media.caton.cloud/master/miji-cgtn-hilife.m3u8
 https://e7f54eadbe28b6cdbe6018ea043f2209.s7c03u.channel-assembly.mediatailor.us-east-2.amazonaws.com/v1/channel/rad-linear-lrn-12core-media-content-s-13033fcf8712/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://static.12core.net/media/content/stream/ad987a51-1720-42a5-a910-14ae251f73ad/1976e1cb4ca8d4790f701dcb1950447e" group-title="Music", streamforce 360
 https://stmv3.tropicalmoonmedia.com/dreamediatv/dreamediatv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://static.12core.net/media/content/stream/cbe94121-f011-4b3c-8840-f2a1b464eb33/def33882a5e7145bbd1c224258408e75" group-title="Comedy", CLOWD TV
-https://e7f54eadbe28b6cdbe6018ea043f2209.s7c03u.channel-assembly.mediatailor.us-east-2.amazonaws.com/v1/channel/rad-linear-lrn-12core-media-content-s-ae443402fe83/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://static.12core.net/media/content/stream/29973d93-4b25-40ce-96db-594ba77acf6b/fffbb1b2a3f69a2e32360e8ec49d1b97" group-title="Entertainment", CLOWD FILM FEST
+https://e7f54eadbe28b6cdbe6018ea043f2209.s7c03u.channel-assembly.mediatailor.us-east-2.amazonaws.com/v1/channel/rad-linear-lrn-12core-media-content-s-15f9f2cb06ba/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://static.12core.net/media/content/stream/f5548c9b-ced2-4b50-bdd9-b9c04b9a2532/2dd6753056ad0a42b93de0abe0e4d75b" group-title="AI", Botflix TV
 https://hls.botflix.tv/tv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://static.12core.net/media/content/stream/67996171-fb78-4834-b791-00d21dedd7f7/54c046e9311c7e2dff87c84965174d7f" group-title="Music", Botflix Radioo
 https://hls.botflix.tv/radioo/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://static.12core.net/media/content/stream/625cda23-3076-4ab4-b912-dee85be9b89a/b1c494c41d634a5c7b735cbb1fe730de" group-title="Music", Lamore Rock Show WebTV
 https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://static.12core.net/media/content/stream/f1c7f30d-f56c-4f51-bcf7-611775aab673/18b007bdbf2006c6738618b946d38efe" group-title="Comedy", CLOWD TV
+https://e7f54eadbe28b6cdbe6018ea043f2209.s7c03u.channel-assembly.mediatailor.us-east-2.amazonaws.com/v1/channel/rad-linear-lrn-12core-media-content-s-4d80fbf53058/index.m3u8
