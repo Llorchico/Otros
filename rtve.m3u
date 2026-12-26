@@ -35,10 +35,15 @@ https://rtvelivestream-clnx.rtve.es/rtvesec/can/la1_can_main_720.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://ztnr.rtve.es/ztnr/3987218.m3u8
 
-#EXTINF:-1 group-title="RTVE Lineales" tvg-name="RTVE 70 Años" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",RTVE 70 Años
+#EXTINF:-1 group-title="RTVE Lineales" tvg-name="Play Navidad" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Play Navidad
 #EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://ztnr.rtve.es/ztnr/17232941.m3u8
+https://ztnr.rtve.es/ztnr/16838746.m3u8
+
+#EXTINF:-1 group-title="RTVE Lineales" tvg-name="2CAT" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",2CAT
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+https://ztnr.rtve.es/ztnr/3987218.m3u8
 
 #EXTINF:-1 group-title="RTVE Lineales" tvg-name="Play Rneaccesible" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Play Rneaccesible
 #EXTVLCOPT:http-referrer=https://www.rtve.es/
@@ -49,6 +54,11 @@ https://ztnr.rtve.es/ztnr/17303384.m3u8
 #EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://ztnr.rtve.es/ztnr/16464389.m3u8
+
+#EXTINF:-1 group-title="RTVE Lineales" tvg-name="RTVE 70 Años" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",RTVE 70 Años
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+https://ztnr.rtve.es/ztnr/17232941.m3u8
 
 #EXTINF:-1 group-title="RTVE Temáticos" tvg-name="RTVE Play La Promesa" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",RTVE Play La Promesa
 #EXTVLCOPT:http-referrer=https://www.rtve.es/
@@ -65,10 +75,30 @@ https://ztnr.rtve.es/ztnr/16862827.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://ztnr.rtve.es/ztnr/16656232.m3u8
 
-#EXTINF:-1 group-title="RTVE Lineales" tvg-name="2CAT" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",2CAT
+#EXTINF:-1 group-title="RTVE Lineales" tvg-name="Voleibol Guaguas Manacor Supercopa Masculina" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Voleibol Guaguas Manacor Supercopa Masculina
 #EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://ztnr.rtve.es/ztnr/3987218.m3u8
+https://ztnr.rtve.es/ztnr/1688877.m3u8
+
+#EXTINF:-1 group-title="RTVE Lineales" tvg-name="Voleibol Andalucia Heidelberg Supercopa Femenina" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Voleibol Andalucia Heidelberg Supercopa Femenina
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+https://ztnr.rtve.es/ztnr/1688877.m3u8
+
+#EXTINF:-1 group-title="RTVE Lineales" tvg-name="Waterpolo Espana Hungria Christmas Challenge Cup" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Waterpolo Espana Hungria Christmas Challenge Cup
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+https://ztnr.rtve.es/ztnr/1688877.m3u8
+
+#EXTINF:-1 group-title="RTVE Lineales" tvg-name="Hockey Patines Sant Cugat Telecable Ok Liga Iberdrola" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Hockey Patines Sant Cugat Telecable Ok Liga Iberdrola
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+https://ztnr.rtve.es/ztnr/1688877.m3u8
+
+#EXTINF:-1 group-title="RTVE Lineales" tvg-name="Voleibol Valencia Melilla Superliga Masculina" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Voleibol Valencia Melilla Superliga Masculina
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+https://ztnr.rtve.es/ztnr/1688877.m3u8
 
 #EXTINF:-1 group-title="RTVE Temáticos" tvg-name="RTVE Play Cuéntame" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",RTVE Play Cuéntame
 #EXTVLCOPT:http-referrer=https://www.rtve.es/
