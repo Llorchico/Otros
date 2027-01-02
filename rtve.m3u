@@ -35,10 +35,10 @@ https://rtvelivestream-clnx.rtve.es/rtvesec/can/la1_can_main_720.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://ztnr.rtve.es/ztnr/3987218.m3u8
 
-#EXTINF:-1 group-title="RTVE Lineales" tvg-name="Play Navidad" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Play Navidad
+#EXTINF:-1 group-title="RTVE Lineales" tvg-name="Play Jose Mota" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Play Jose Mota
 #EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://ztnr.rtve.es/ztnr/16838746.m3u8
+https://ztnr.rtve.es/ztnr/16464384.m3u8
 
 #EXTINF:-1 group-title="RTVE Lineales" tvg-name="2CAT" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",2CAT
 #EXTVLCOPT:http-referrer=https://www.rtve.es/
@@ -49,6 +49,11 @@ https://ztnr.rtve.es/ztnr/3987218.m3u8
 #EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://ztnr.rtve.es/ztnr/17303384.m3u8
+
+#EXTINF:-1 group-title="RTVE Lineales" tvg-name="Play Navidad" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Play Navidad
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+https://ztnr.rtve.es/ztnr/16838746.m3u8
 
 #EXTINF:-1 group-title="RTVE Temáticos" tvg-name="RTVE Somos Cine" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",RTVE Somos Cine
 #EXTVLCOPT:http-referrer=https://www.rtve.es/
@@ -75,16 +80,6 @@ https://ztnr.rtve.es/ztnr/16862827.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://ztnr.rtve.es/ztnr/16656232.m3u8
 
-#EXTINF:-1 group-title="RTVE Lineales" tvg-name="Voleibol Guaguas Manacor Supercopa Masculina" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Voleibol Guaguas Manacor Supercopa Masculina
-#EXTVLCOPT:http-referrer=https://www.rtve.es/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://ztnr.rtve.es/ztnr/1688877.m3u8
-
-#EXTINF:-1 group-title="RTVE Lineales" tvg-name="Voleibol Andalucia Heidelberg Supercopa Femenina" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Voleibol Andalucia Heidelberg Supercopa Femenina
-#EXTVLCOPT:http-referrer=https://www.rtve.es/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://ztnr.rtve.es/ztnr/1688877.m3u8
-
 #EXTINF:-1 group-title="RTVE Lineales" tvg-name="Waterpolo Espana Hungria Christmas Challenge Cup" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Waterpolo Espana Hungria Christmas Challenge Cup
 #EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
@@ -105,12 +100,12 @@ https://ztnr.rtve.es/ztnr/1688877.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://ztnr.rtve.es/ztnr/16464390.m3u8
 
-#EXTINF:-1 group-title="RTVE Temáticos" tvg-name="RTVE La Revuelta" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",RTVE La Revuelta
-#EXTVLCOPT:http-referrer=https://www.rtve.es/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
-https://ztnr.rtve.es/ztnr/16464388.m3u8
-
 #EXTINF:-1 group-title="RTVE Temáticos" tvg-name="Conciertos Radio 3" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",Conciertos Radio 3
 #EXTVLCOPT:http-referrer=https://www.rtve.es/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 https://ztnr.rtve.es/ztnr/16464399.m3u8
+
+#EXTINF:-1 group-title="RTVE Temáticos" tvg-name="RTVE La Revuelta" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200",RTVE La Revuelta
+#EXTVLCOPT:http-referrer=https://www.rtve.es/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+https://ztnr.rtve.es/ztnr/16464388.m3u8
